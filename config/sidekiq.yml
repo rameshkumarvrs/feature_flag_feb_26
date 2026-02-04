@@ -1,0 +1,8 @@
+:concurrency: 5
+:queues:
+  - default
+  - mailers
+:schedule:
+  send_message_every_15_minutes:
+    cron: "*/15 * * * *"
+    class: "SendMessageJob"
